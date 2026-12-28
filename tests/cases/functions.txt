@@ -1,0 +1,14 @@
+fun factorial(n) {
+    if (n <= 1) return 1;
+    return n * factorial(n - 1);
+}
+print(factorial(5));
+
+fun counter() {
+    let count = 0;
+    fun next() { count = count + 1; return count; }
+    return next;
+}
+let c = counter();
+print(c());
+print(c());

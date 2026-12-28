@@ -1,0 +1,11 @@
+// precedence, types, scope
+print(1 + 2 * 3);
+print((1 + 2) * 3);
+print(10 % 4 - -2);
+print("ab" + "cd");
+print(!null && true || false);
+print(1 == 1 && 1 != 2);
+let x = "outer";
+{ let x = "inner"; print(x); }
+print(x);
+if (x == "outer") print("yes"); else print("no");
